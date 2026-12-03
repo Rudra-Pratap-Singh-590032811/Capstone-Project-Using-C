@@ -41,5 +41,3 @@ Choose 1 Add bus. Example: ID 101, bus number 101, route 10, Dehradun to Delhi, 
 - Use a single program instance at a time; concurrent writers are not supported.
 - Back up all four generated data files together. A failed write or interrupted save may leave a partial set.
 
-## Viva concepts
-Structures, enum, arrays, pointers, dynamic allocation with calloc/realloc/free, input validation, functions, searching, file I/O, uniqueness checks, console reports, switch-based menu.
