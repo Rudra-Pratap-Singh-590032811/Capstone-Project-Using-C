@@ -1,0 +1,9 @@
+RED FORCE - PASSENGER AND REVENUE REPORT
+
+Booking 1001 | Passenger rudra pratap singh | Bus ID 50012 | Seats 2 | Rs 330.00 | CANCELLED
+Booking 1002 | Passenger Rudra Pratap Singh | Bus ID 101 | Seats 2 | Rs 1100.00 | CANCELLED
+Booking 1003 | Passenger arvind | Bus ID 201 | Seats 2 | Rs 2000.00 | ACTIVE
+
+Active bookings: 1
+Cancelled bookings: 2
+Active booking revenue (not payments collected): Rs 2000.00
